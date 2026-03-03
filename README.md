@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Dheeraj
 Welcome to my GitHub profile! I'm passionate about developing AI-first APIs, exploring advanced agent architectures, and building innovative solutions in cloud and network domains.
 
+![Profile Views](https://komarev.com/ghpvc/?username=dheeraj966&color=blue)
+
 ---
 
 ## 🚀 Featured AI API-First Projects
@@ -14,9 +16,6 @@ Welcome to my GitHub profile! I'm passionate about developing AI-first APIs, exp
 - **AI Model Training Infrastructure:**  
   *Focused on scalable, cloud-hosted environments for training, launching, and maintaining AI models.*
 
-> **Project Metrics:**  
-> - **Commits:** [See repositories for details]
-
 ---
 
 ## 🛠️ Technical Expertise
@@ -25,6 +24,14 @@ Welcome to my GitHub profile! I'm passionate about developing AI-first APIs, exp
 - **Agent Architecture:** Long-context conversation systems
 - Large-scale dataset management  
 - Efficient training on pipelines using SQL/DB technologies
+
+---
+
+## 📊 GitHub Stats
+
+![Dheeraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dheeraj966&show_icons=true&theme=default&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dheeraj966&layout=compact&hide_border=true)
 
 ---
 
@@ -49,4 +56,4 @@ Currently expanding my expertise in:
 ---
 
 > **Let's connect!**  
-> [GitHub](https://github.com/dheeraj966) | [LinkedIn](#) | [Email 1: maxwell.maxwell966@gmail.com](mailto:maxwell.maxwell966@gmail.com) | [Email 2: ugs22186_ece.dheeraj@cbit.org.in](mailto:ugs22186_ece.dheeraj@cbit.org.in)
+> [GitHub](https://github.com/dheeraj966) | [Email: maxwell.maxwell966@gmail.com](mailto:maxwell.maxwell966@gmail.com)
