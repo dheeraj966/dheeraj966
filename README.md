@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I'm passionate about developing AI-first APIs, exp
 
 ---
 
-## 🛠️ Technical Expertise
+## 🛠️ Technical knowledge
 
 - **Cloud & Infrastructure:** Building scalable AI training environments
 - **Agent Architecture:** Long-context conversation systems
@@ -32,7 +32,7 @@ Welcome to my GitHub profile! I'm passionate about developing AI-first APIs, exp
 
 I'm committed to developing critical software technologies:
 
-- **Training, launching, and maintaining cloud-hosted software**
+- **launching, and maintaining cloud-hosted software**
 - **Support projects for cloud platform training**
 - **Advanced operations across network domains and operating systems**
 - **Exploring new configurations, protocols, and architectures to develop models**
@@ -41,12 +41,11 @@ I'm committed to developing critical software technologies:
 
 ## 📚 Learning & Growth
 
-Currently expanding my expertise in:
+Currently expanding my expertise knowledge in ai:
 - Large dataset management for AI
 - Training methodologies for advanced AI models
 - SQL & database languages for scalable AI infrastructure
 
----
 
 > **Let's connect!**  
-> [GitHub](https://github.com/dheeraj966) | [LinkedIn](#) | [Email 1: maxwell.maxwell966@gmail.com](mailto:maxwell.maxwell966@gmail.com) | [Email 2: ugs22186_ece.dheeraj@cbit.org.in](mailto:ugs22186_ece.dheeraj@cbit.org.in)
+> [GitHub](https://github.com/dheeraj966) | [LinkedIn](#) | [Email 1: dheeraj,morampudi966@gmail.com](mailtodheeraj,morampudi966@gmail.com) | 
