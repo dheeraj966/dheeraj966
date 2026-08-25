@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Dheeraj
-Welcome to my GitHub profile! I'm passionate about developing AI-first APIs, exploring advanced agent architectures, and building innovative solutions in cloud and network domains.
+Welcome to my GitHub profile! I'm passionate about developing AI-first related projects, exploring advanced agent architectures, and building innovative solutions in full stack opensource.
 
 ---
 
-## 🚀 Featured AI API-First Projects
+## 🚀 Featured AI API Projects
 
 - **Conversational AI Agent Architecture:**  
   *Developing flexible support infrastructure for long-context conversations, enabling dynamic AI interactions and memory management.*
