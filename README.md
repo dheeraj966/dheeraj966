@@ -44,7 +44,7 @@ I'm committed to developing critical software technologies:
 Currently expanding my expertise knowledge in ai:
 - Large dataset management for AI
 - Training methodologies for advanced AI models
-- SQL & database languages for scalable AI infrastructure
+- web development languages such as html5,css and javascript for enhanced AI infrastructure
 
 
 > **Let's connect!**  
